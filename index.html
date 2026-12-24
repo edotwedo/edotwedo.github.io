@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Phil Marler — Founder, Mega Zword</title>
+  <meta name="description" content="Founder of Mega Zword. Building AI Switchboard, RobinTHood, SanStatic, Terrarium, and ptown." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%230b1017'/><text x='32' y='44' font-size='34' text-anchor='middle' fill='%23f5b942'>M</text></svg>" />
+  <style>
+    :root {
+      --bg: #0b1017;
+      --card: #121a24;
+      --border: rgba(255, 255, 255, 0.09);
+      --text: #f3f5f7;
+      --muted: #9aa7b8;
+      --accent: #f5b942;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(900px 500px at 15% -10%, rgba(245, 185, 66, 0.12), transparent 60%), var(--bg);
+      color: var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.55;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 48px 20px 72px; }
+    header { margin-bottom: 40px; }
+    .kicker { color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+    h1 { margin: 10px 0 12px; font-size: clamp(2rem, 5vw, 3.1rem); letter-spacing: -0.025em; line-height: 1.08; }
+    .lead { color: var(--muted); font-size: 1.08rem; max-width: 66ch; margin: 0 0 22px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-flex; align-items: center; padding: 10px 16px; border-radius: 10px;
+      text-decoration: none; font-weight: 650; font-size: 14px; border: 1px solid var(--border); color: var(--text);
+    }
+    .btn.primary { background: var(--accent); color: #16181c; border-color: transparent; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+      overflow: hidden; display: flex; flex-direction: column;
+    }
+    .card img { width: 100%; height: 175px; object-fit: cover; display: block; border-bottom: 1px solid var(--border); }
+    .card-body { padding: 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+    .tag { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+    .card h2 { margin: 0; font-size: 1.18rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.94rem; flex: 1; }
+    .card-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
+    .card a.more { color: var(--accent); font-weight: 650; font-size: 13.5px; text-decoration: none; }
+    section.exp { margin-top: 40px; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; }
+    section.exp h2 { margin: 0 0 10px; font-size: 1.2rem; }
+    section.exp ul { margin: 8px 0 0; padding-left: 18px; color: var(--muted); }
+    section.exp li + li { margin-top: 6px; }
+    footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="kicker">Tacoma, Washington · Mega Zword</div>
+      <h1>Phil Marler</h1>
+      <p class="lead">
+        Founder of Mega Zword — building <strong>AI Switchboard</strong>, mission control for multi-agent software teams.
+        20 years in wireless, focused on shipping practical tools that let small teams move like much bigger ones.
+      </p>
+      <div class="links">
+        <a class="btn primary" href="https://switchboard.megazword.com" target="_blank" rel="noopener">AI Switchboard</a>
+        <a class="btn" href="https://megazword.com" target="_blank" rel="noopener">Mega Zword</a>
+        <a class="btn" href="https://sanstatic.com" target="_blank" rel="noopener">SanStatic</a>
+        <a class="btn" href="https://github.com/edotwedo/RobinTHood" target="_blank" rel="noopener">RobinTHood (GitHub)</a>
+        <a class="btn" href="mailto:support@megazword.com">support@megazword.com</a>
+      </div>
+    </header>
+
+    <section class="grid" aria-label="Selected projects">
+      <article class="card">
+        <div class="card-body">
+          <span class="tag">Developer Tools · Windows &amp; Linux</span>
+          <h2>AI Switchboard</h2>
+          <p>Desktop mission control that runs Claude, Codex, Gemini, Grok, and local models side by side on shared project boards, with structured handoffs, verification guards, remote phone relay, and cost tracking. Live downloads for Windows 11 and Ubuntu 24.04.</p>
+          <div class="card-links">
+            <a class="more" href="https://switchboard.megazword.com" target="_blank" rel="noopener">switchboard.megazword.com →</a>
+            <a class="more" href="https://megazword.com" target="_blank" rel="noopener">megazword.com →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="img/robinthood.png" alt="RobinTHood mobile app" />
+        <div class="card-body">
+          <span class="tag">Mobile App · iOS &amp; Android</span>
+          <h2>RobinTHood</h2>
+          <p>Cross-platform mobile app built with React Native / Expo with public source repository, TestFlight beta distribution, and Android build pipeline.</p>
+          <div class="card-links">
+            <a class="more" href="https://github.com/edotwedo/RobinTHood" target="_blank" rel="noopener">github.com/edotwedo/RobinTHood →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="img/sanstatic.png" alt="SanStatic bilingual wireless comparison" />
+        <div class="card-body">
+          <span class="tag">Wireless · English &amp; Spanish</span>
+          <h2>SanStatic</h2>
+          <p>Plain-language English and Spanish mobile plan comparison and unlocked refurbished phone store built to help households cut unnecessary wireless bills.</p>
+          <div class="card-links">
+            <a class="more" href="https://sanstatic.com" target="_blank" rel="noopener">sanstatic.com →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="img/raqa.png" alt="Terrarium / RAQA 3D island game world" />
+        <div class="card-body">
+          <span class="tag">3D Web World · Interactive Sandbox</span>
+          <h2>Terrarium (RAQA World)</h2>
+          <p>Story-driven 3D island exploration game featuring custom character creation, multi-chapter world progression, and interactive game modes.</p>
+          <div class="card-links">
+            <a class="more" href="https://raqa.world" target="_blank" rel="noopener">raqa.world →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="img/ptown.png" alt="ptown 3D Parkland exploration game at Neon Dusk with sculpted Mt. Rainier" />
+        <div class="card-body">
+          <span class="tag">3D Web Game · Three.js &amp; LiDAR</span>
+          <h2>ptown (Parkland, WA)</h2>
+          <p>Interactive 3D exploration sandbox recreating Parkland, Spanaway, and Pacific Lutheran University from real USGS 3DEP LiDAR elevation, Overture footprints, and NAIP aerials — vehicles, drone &amp; RC jet flight, weather, sculpted Mt. Rainier alpenglow, and Field Journal.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="exp" aria-label="Experience">
+      <h2>Experience</h2>
+      <ul>
+        <li><strong>Founder, Mega Zword (2026 – Present)</strong> — Building and shipping AI Switchboard, SanStatic, RobinTHood, Terrarium, and ptown from Tacoma, WA.</li>
+        <li><strong>20 Years in Wireless</strong> — Helping families, workers, and small businesses match the right phones and service plans with straight-talk advice.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>Phil Marler · Mega Zword</span>
+      <span>Tacoma, Washington</span>
+    </footer>
+  </main>
+</body>
+</html>
